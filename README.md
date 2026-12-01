@@ -192,11 +192,11 @@ Antes de modificar el código, identifica qué color tiene cada uno de los párr
 
 Añade las reglas CSS necesarias para conseguir el siguiente resultado:
 
-| Elemento       | Color deseado |
-|----------------|---------------|
-| Primer párrafo | Verde         |
-| Segundo párrafo| Azul          |
-| Tercer párrafo | Naranja       |
+| Elemento       | Color deseado  |
+|----------------|----------------|
+| Primer párrafo | Verde 🟢      |
+| Segundo párrafo| Azul 🔵       |
+| Tercer párrafo | Naranja 🟠    |
 
 Justifica por qué las nuevas reglas prevalecen sobre las originales.
 
