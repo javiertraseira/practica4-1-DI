@@ -1,4 +1,4 @@
-# Práctica 4.1 Selectores, cascada y depuración de estilos CSS
+# Práctica 4.1 Repaso de selectores, cascada y depuración de estilos en CSS
 
 En esta práctica trabajaremos con los diferentes **selectores CSS** vistos en la *Unidad 4.1*, así como con los mecanismos que utiliza el navegador para resolver
 los conflictos entre diferentes reglas de estilo.
