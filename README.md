@@ -7,6 +7,8 @@ Además, utilizaremos las **herramientas de desarrollo del navegador** para anal
 
 ## Parte 1 Aplicación de selectores CSS
 
+Entorno de trabajo: Visual Studio Code.
+
 A partir del documento HTML del repositorio [(ejercicio4.1.html)](https://github.com/javiertraseira/practica4-1-DI/blob/main/ejercicio4.1.html), realiza las siguientes tareas:
 
 1. Añade los **selectores CSS** que falten para aplicar las reglas deseadas.
@@ -25,14 +27,18 @@ A partir del documento HTML del repositorio [(ejercicio4.1.html)](https://github
 
 ## Parte 2 Análisis de la cascada y especificidad
 
-Para cada uno de los siguientes ejercicios:
+**Entorno de trabajo:** [CodePen](https://codepen.io/).
 
-1. Determina qué reglas CSS afectan directamente al elemento indicado y cuáles podrían afectarle mediante la herencia.
-2. Calcula la especificidad de los selectores implicados.
-3. Indica qué regla prevalecerá y cuál será el resultado visual, justificando tu respuesta.
-4. Comprueba el resultado utilizando el **inspector de elementos** del navegador (F12).
+CodePen es un editor web que permite trabajar con HTML y CSS y visualizar los resultados en tiempo real.
 
-Incluye una captura del inspector en cada ejercicio en la que se puedan observar las declaraciones aplicadas y, cuando corresponda, las declaraciones descartadas.
+Para cada ejercicio:
+
+1. Crea un nuevo *Pen* e introduce el código HTML y CSS proporcionado en sus correspondientes paneles.
+2. Analiza las reglas CSS, calcula la especificidad de los selectores implicados y responde a las preguntas planteadas.
+3. Comprueba tus respuestas utilizando el **inspector de elementos** del navegador (F12).
+4. Guarda el ejercicio e incluye su enlace en el fichero `README.md` de la práctica.
+
+Incluye una captura del inspector por ejercicio en la que se puedan observar las declaraciones aplicadas y, cuando corresponda, las declaraciones descartadas.
 
 ### Ejercicio 2.1. Especificidad
 
